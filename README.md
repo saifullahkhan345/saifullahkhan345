@@ -54,7 +54,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=saifullahkhan345&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saifullahkhan345&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%" alt="Activity Graph" />
-</p>
