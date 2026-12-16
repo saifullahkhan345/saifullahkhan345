@@ -110,12 +110,6 @@ Company website for a software house, built to turn visitors into client inquiri
 
 <br/>
 
-## GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=saifullahkhan345&theme=tokyonight&hide_border=true&background=0D1117&ring=5FB3A8&fire=5FB3A8&currStreakLabel=5FB3A8" alt="GitHub streak" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" width="100%" alt="footer" />
 </p>
