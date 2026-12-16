@@ -1,4 +1,4 @@
-# Hi, I'm Saifullah 
+# Hi, I'm Saifullah 👋
 
 Full Stack Developer and CTO at **Elexoft**. I build web and cloud platforms that keep working as they grow: marketplaces, admin dashboards, booking systems and SaaS products.
 
@@ -20,5 +20,5 @@ Full Stack Developer and CTO at **Elexoft**. I build web and cloud platforms tha
 Most of my client work lives in private repos. Happy to walk through any of it.
 
 ### Get in touch
-- LinkedIn: [saifullahkhan-cto](https://www.linkedin.com/in/saifullahkhan-cto/)
+- LinkedIn: [saifullahkhan345](https://www.linkedin.com/in/saifullahkhan345/)
 - Email: saifikhan79706@gmail.com
