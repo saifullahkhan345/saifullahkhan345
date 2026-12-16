@@ -11,7 +11,7 @@ Full Stack Developer and CTO at **Elexoft**. I build web and cloud platforms tha
 **Payments:** Stripe
 
 ### Some things I've built
-- **WizBay**: members-only luxury fashion marketplace, web plus iOS and Android ([wizbay.com](https://wizbay.com))
+- **WizBay**: members-only luxury fashion marketplace, web  ([wizbay.com](https://wizbay.com))
 - **Tryghelaf**: brand website for the Saudi market ([tryghelaf.sa](https://tryghelaf.sa))
 - **Mecca Fitness**: multi-vendor marketplace with community, chat, bookings and events
 - **Pod Map**: lets people in hard-to-reach areas receive deliveries at a host's address
