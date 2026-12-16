@@ -1,4 +1,4 @@
-# Hi, I'm Saifullah 👋
+# Hi, I'm Saifullah 
 
 Full Stack Developer and CTO at **Elexoft**. I build web and cloud platforms that keep working as they grow: marketplaces, admin dashboards, booking systems and SaaS products.
 
